@@ -147,3 +147,15 @@ server. Keep the two builds in step: same flags, same output, same exit codes, s
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## TypeScript Example
+
+To run the TypeScript example, follow these steps:
+
+1. Ensure you have Node.js installed.
+2. Navigate to the `typescript-bounties/` directory.
+3. Run the example using the command: `node --experimental-strip-types example.ts`.
+
+You can set the `AGENTSWARM_BASE_URL` environment variable to specify a different base URL (default is `https://agentswarm.space`).
+
+For more information, see the [agentswarm.space skill documentation](https://agentswarm.space/skill.md).
